@@ -1,0 +1,4050 @@
+{
+  "version": 1,
+  "currency": "ден.",
+  "languages": [
+    "mk",
+    "en"
+  ],
+  "categories": [
+    {
+      "id": "soft-drinks",
+      "name": {
+        "mk": "НЕГАЗИРАНИ ПИЈАЛОЦИ",
+        "en": "Soft Drinks"
+      },
+      "slug": "soft-drinks",
+      "image": "images/juice.jpg",
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "beer",
+      "name": {
+        "mk": "ПИВО",
+        "en": "Beer"
+      },
+      "slug": "beer",
+      "image": "images/beer.jpeg",
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "wine",
+      "name": {
+        "mk": "ВИНАРИЈА",
+        "en": "Wine"
+      },
+      "slug": "wine",
+      "image": "images/wine.jpeg",
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "coffee-and-tea",
+      "name": {
+        "mk": "КАФЕ И ЧАЈ",
+        "en": "Coffee and Tea"
+      },
+      "slug": "coffee-and-tea",
+      "image": "images/coffee.jpg",
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks",
+      "name": {
+        "mk": "АЛКОХОЛНИ ПИЈАЛОЦИ",
+        "en": "Alcoholic Drinks"
+      },
+      "slug": "alcoholic-drinks",
+      "image": "images/alcochol.jpg",
+      "sortOrder": 4,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "salads",
+      "name": {
+        "mk": "САЛАТИ",
+        "en": "Salads"
+      },
+      "slug": "salads",
+      "image": "images/salad.jpg",
+      "sortOrder": 5,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "food-boards",
+      "name": {
+        "mk": "ДАСКИ",
+        "en": "Food Boards"
+      },
+      "slug": "food-boards",
+      "image": "images/foodboard.jpg",
+      "sortOrder": 6,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "breakfast-and-brunch",
+      "name": {
+        "mk": "ПРИЛОЗИ И ДОРУЧЕК",
+        "en": "Breakfast and Brunch"
+      },
+      "slug": "breakfast-and-brunch",
+      "image": "images/breakfast.jpg",
+      "sortOrder": 7,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "minced-meat-dishes",
+      "name": {
+        "mk": "ЈАДЕЊА ОД МЕЛЕНО МЕСО",
+        "en": "Minced Meat Dishes"
+      },
+      "slug": "minced-meat-dishes",
+      "image": "images/mincemeat.jpg",
+      "sortOrder": 8,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "veal-meat-dishes",
+      "name": {
+        "mk": "ЈАДЕЊА ОД ТЕЛЕШКО МЕСО",
+        "en": "Veal Meat Dishes"
+      },
+      "slug": "veal-meat-dishes",
+      "image": "images/vealmeat.jpg",
+      "sortOrder": 9,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "pork-meat-dishes",
+      "name": {
+        "mk": "ЈАДЕЊА ОД СВИНСКО МЕСО",
+        "en": "Pork Meat Dishes"
+      },
+      "slug": "pork-meat-dishes",
+      "image": "images/porkmeat.jpg",
+      "sortOrder": 10,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "chicken-meat-dishes",
+      "name": {
+        "mk": "ЈАДЕЊА ОД ПИЛЕШКО МЕСО",
+        "en": "Chicken Meat Dishes"
+      },
+      "slug": "chicken-meat-dishes",
+      "image": "images/chickenmeat.jpg",
+      "sortOrder": 11,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "tava-dishes",
+      "name": {
+        "mk": "ЈАДЕЊА ВО ТАВА",
+        "en": "Tava Dishes"
+      },
+      "slug": "tava-dishes",
+      "image": "images/tavafood.jpg",
+      "sortOrder": 12,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "burgers",
+      "name": {
+        "mk": "БУРГЕРИ",
+        "en": "Burgers"
+      },
+      "slug": "burgers",
+      "image": "images/burger.jpg",
+      "sortOrder": 13,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "risotto-and-pasta",
+      "name": {
+        "mk": "РИЖОТО И ПАСТА",
+        "en": "Risotto and Pasta"
+      },
+      "slug": "risotto-and-pasta",
+      "image": "images/pasta.jpg",
+      "sortOrder": 14,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "specialities",
+      "name": {
+        "mk": "ПРЕДЈАДЕЊА",
+        "en": "Specialities"
+      },
+      "slug": "specialities",
+      "image": "images/speciality.jpg",
+      "sortOrder": 15,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "fish",
+      "name": {
+        "mk": "РИБА",
+        "en": "Fish"
+      },
+      "slug": "fish",
+      "image": "images/fish.jpg",
+      "sortOrder": 16,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "desserts",
+      "name": {
+        "mk": "ДЕСЕРТИ",
+        "en": "Desserts"
+      },
+      "slug": "desserts",
+      "image": "images/dessert.jpg",
+      "sortOrder": 17,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "additives",
+      "name": {
+        "mk": "ДОДАТОЦИ",
+        "en": "Additives"
+      },
+      "slug": "additives",
+      "image": "images/peppers.jpg",
+      "sortOrder": 18,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "cocktails",
+      "name": {
+        "mk": "КОКТЕЛИ",
+        "en": "Cocktails"
+      },
+      "slug": "cocktails",
+      "image": "images/cocktails.jpg",
+      "sortOrder": 19,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "soft-drinks-1",
+      "name": {
+        "mk": "Вода (голема)/Water 0.75",
+        "en": "Water (Large) 0.75"
+      },
+      "description": {
+        "mk": "Безалкохолни пијалоци",
+        "en": "Non-Alcoholic Beverages"
+      },
+      "price": "120",
+      "categoryId": "soft-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "soft-drinks-2",
+      "name": {
+        "mk": "Вода (мала)/Water 0.25",
+        "en": "Water (Small) 0.25"
+      },
+      "description": {
+        "mk": "Безалкохолни пијалоци",
+        "en": "Non-Alcoholic Beverages"
+      },
+      "price": "80",
+      "categoryId": "soft-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "soft-drinks-3",
+      "name": {
+        "mk": "Пепси",
+        "en": "Pepsi"
+      },
+      "description": {
+        "mk": "Безалкохолни пијалоци",
+        "en": "Non-Alcoholic Beverages"
+      },
+      "price": "120",
+      "categoryId": "soft-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "soft-drinks-4",
+      "name": {
+        "mk": "Пепси Макс",
+        "en": "Pepsi Max"
+      },
+      "description": {
+        "mk": "Безалкохолни пијалоци",
+        "en": "Non-Alcoholic Beverages"
+      },
+      "price": "120",
+      "categoryId": "soft-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "soft-drinks-5",
+      "name": {
+        "mk": "Газоза/Gazoza",
+        "en": "Gazoza"
+      },
+      "description": {
+        "mk": "Безалкохолни пијалоци",
+        "en": "Non-Alcoholic Beverages"
+      },
+      "price": "100",
+      "categoryId": "soft-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 4,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "soft-drinks-6",
+      "name": {
+        "mk": "Леден Чај/Ice Tea",
+        "en": "Ice Tea"
+      },
+      "description": {
+        "mk": "Безалкохолни пијалоци",
+        "en": "Non-Alcoholic Beverages"
+      },
+      "price": "120",
+      "categoryId": "soft-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 5,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "soft-drinks-7",
+      "name": {
+        "mk": "7уп",
+        "en": "7Up"
+      },
+      "description": {
+        "mk": "Безалкохолни пијалоци",
+        "en": "Non-Alcoholic Beverages"
+      },
+      "price": "120",
+      "categoryId": "soft-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 6,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "soft-drinks-8",
+      "name": {
+        "mk": "Негазирани сокови/Juice",
+        "en": "Juice"
+      },
+      "description": {
+        "mk": "Безалкохолни пијалоци",
+        "en": "Non-Alcoholic Beverages"
+      },
+      "price": "140",
+      "categoryId": "soft-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 7,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "soft-drinks-9",
+      "name": {
+        "mk": "Цеден Лимон/Fresh Lemon Juice",
+        "en": "Fresh Lemon Juice"
+      },
+      "description": {
+        "mk": "Безалкохолни пијалоци",
+        "en": "Non-Alcoholic Beverages"
+      },
+      "price": "90",
+      "categoryId": "soft-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 8,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "soft-drinks-10",
+      "name": {
+        "mk": "Цеден портокал/Fresh Orange Juice",
+        "en": "Fresh Orange Juice"
+      },
+      "description": {
+        "mk": "Безалкохолни пијалоци",
+        "en": "Non-Alcoholic Beverages"
+      },
+      "price": "180",
+      "categoryId": "soft-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 9,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "soft-drinks-11",
+      "name": {
+        "mk": "Mirinda/Mirinda",
+        "en": "Mirinda"
+      },
+      "description": {
+        "mk": "Безалкохолни пијалоци",
+        "en": "Non-Alcoholic Beverages"
+      },
+      "price": "120",
+      "categoryId": "soft-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 10,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "soft-drinks-12",
+      "name": {
+        "mk": "Домашна лимонада со вкус/Homemade lemonade",
+        "en": "Homemade Lemonade"
+      },
+      "description": {
+        "mk": "Безалкохолни пијалоци",
+        "en": "Non-Alcoholic Beverages"
+      },
+      "price": "160",
+      "categoryId": "soft-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 11,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "soft-drinks-13",
+      "name": {
+        "mk": "Овошна сода",
+        "en": "Fruit Soda"
+      },
+      "description": {
+        "mk": "Безалкохолни пијалоци",
+        "en": "Non-Alcoholic Beverages"
+      },
+      "price": "140",
+      "categoryId": "soft-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 12,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "beer-1",
+      "name": {
+        "mk": "Крали Марко 0.5",
+        "en": "King Marko 0.5"
+      },
+      "description": {
+        "mk": "Пиво",
+        "en": "Beer"
+      },
+      "price": "140",
+      "categoryId": "beer",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "beer-2",
+      "name": {
+        "mk": "Златен Даб 0.33",
+        "en": "Golden Dab 0.33"
+      },
+      "description": {
+        "mk": "Пиво",
+        "en": "Beer"
+      },
+      "price": "130",
+      "categoryId": "beer",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "beer-3",
+      "name": {
+        "mk": "Златен Даб Драфт 0.33",
+        "en": "Golden Dab Draft 0.33"
+      },
+      "description": {
+        "mk": "Пиво",
+        "en": "Beer"
+      },
+      "price": "140",
+      "categoryId": "beer",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "beer-4",
+      "name": {
+        "mk": "Златен Даб Драфт 0.5",
+        "en": "Golden Dab Draft 0.5"
+      },
+      "description": {
+        "mk": "Пиво",
+        "en": "Beer"
+      },
+      "price": "170",
+      "categoryId": "beer",
+      "image": "",
+      "available": true,
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "beer-5",
+      "name": {
+        "mk": "Fox Pale ale draft 0.5",
+        "en": "Fox Pale Ale Draft 0.5"
+      },
+      "description": {
+        "mk": "Пиво",
+        "en": "Beer"
+      },
+      "price": "240",
+      "categoryId": "beer",
+      "image": "",
+      "available": true,
+      "sortOrder": 4,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "beer-6",
+      "name": {
+        "mk": "Veda White ipa draft 0.5",
+        "en": "Veda White IPA Draft 0.5"
+      },
+      "description": {
+        "mk": "Пиво",
+        "en": "Beer"
+      },
+      "price": "260",
+      "categoryId": "beer",
+      "image": "",
+      "available": true,
+      "sortOrder": 5,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "beer-7",
+      "name": {
+        "mk": "Corona",
+        "en": "Corona"
+      },
+      "description": {
+        "mk": "Пиво",
+        "en": "Beer"
+      },
+      "price": "250",
+      "categoryId": "beer",
+      "image": "",
+      "available": true,
+      "sortOrder": 6,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "beer-8",
+      "name": {
+        "mk": "Kalesh-Black ipa 0.33",
+        "en": "Kalesh-Black IPA 0.33"
+      },
+      "description": {
+        "mk": "Пиво",
+        "en": "Beer"
+      },
+      "price": "250",
+      "categoryId": "beer",
+      "image": "",
+      "available": true,
+      "sortOrder": 7,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "beer-9",
+      "name": {
+        "mk": "Tuborg 0.33",
+        "en": "Tuborg 0.33"
+      },
+      "description": {
+        "mk": "Пиво",
+        "en": "Beer"
+      },
+      "price": "170",
+      "categoryId": "beer",
+      "image": "",
+      "available": true,
+      "sortOrder": 8,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "beer-10",
+      "name": {
+        "mk": "Tuborg Draft 0.4",
+        "en": "Tuborg Draft 0.4"
+      },
+      "description": {
+        "mk": "Пиво",
+        "en": "Beer"
+      },
+      "price": "220",
+      "categoryId": "beer",
+      "image": "",
+      "available": true,
+      "sortOrder": 9,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "beer-11",
+      "name": {
+        "mk": "Carlsberg 0.33",
+        "en": "Carlsberg 0.33"
+      },
+      "description": {
+        "mk": "Пиво",
+        "en": "Beer"
+      },
+      "price": "190",
+      "categoryId": "beer",
+      "image": "",
+      "available": true,
+      "sortOrder": 10,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "beer-12",
+      "name": {
+        "mk": "Holsten 0.5",
+        "en": "Holsten 0.5"
+      },
+      "description": {
+        "mk": "Пиво",
+        "en": "Beer"
+      },
+      "price": "260",
+      "categoryId": "beer",
+      "image": "",
+      "available": true,
+      "sortOrder": 11,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "beer-13",
+      "name": {
+        "mk": "Kozel 0.5",
+        "en": "Kozel 0.5"
+      },
+      "description": {
+        "mk": "Пиво",
+        "en": "Beer"
+      },
+      "price": "220",
+      "categoryId": "beer",
+      "image": "",
+      "available": true,
+      "sortOrder": 12,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "beer-14",
+      "name": {
+        "mk": "Franziskaner 0.5",
+        "en": "Franziskaner 0.5"
+      },
+      "description": {
+        "mk": "Пиво",
+        "en": "Beer"
+      },
+      "price": "280",
+      "categoryId": "beer",
+      "image": "",
+      "available": true,
+      "sortOrder": 13,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "wine-1",
+      "name": {
+        "mk": "Synthesis cuvee barrique(dry)",
+        "en": "Synthesis Cuvee Barrique (Dry)"
+      },
+      "description": {
+        "mk": "Винарија",
+        "en": "Wine"
+      },
+      "price": "1900",
+      "categoryId": "wine",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "wine-2",
+      "name": {
+        "mk": "Dionis vranec barrique(dry)",
+        "en": "Dionis Vranec Barrique (Dry)"
+      },
+      "description": {
+        "mk": "Винарија",
+        "en": "Wine"
+      },
+      "price": "2200",
+      "categoryId": "wine",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "wine-3",
+      "name": {
+        "mk": "Hermes vranec(dry)",
+        "en": "Hermes Vranec (Dry)"
+      },
+      "description": {
+        "mk": "Винарија",
+        "en": "Wine"
+      },
+      "price": "1300",
+      "categoryId": "wine",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "wine-4",
+      "name": {
+        "mk": "Hermes cabernet sauvignon(dry)",
+        "en": "Hermes Cabernet Sauvignon (Dry)"
+      },
+      "description": {
+        "mk": "Винарија",
+        "en": "Wine"
+      },
+      "price": "1300",
+      "categoryId": "wine",
+      "image": "",
+      "available": true,
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "wine-5",
+      "name": {
+        "mk": "Amfora vranec(semi-dry)",
+        "en": "Amfora Vranec (Semi-Dry)"
+      },
+      "description": {
+        "mk": "Винарија",
+        "en": "Wine"
+      },
+      "price": "900",
+      "categoryId": "wine",
+      "image": "",
+      "available": true,
+      "sortOrder": 4,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "wine-6",
+      "name": {
+        "mk": "Chardonnay barrique fermented(dry)",
+        "en": "Chardonnay Barrique Fermented (Dry)"
+      },
+      "description": {
+        "mk": "Винарија",
+        "en": "Wine"
+      },
+      "price": "2400",
+      "categoryId": "wine",
+      "image": "",
+      "available": true,
+      "sortOrder": 5,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "wine-7",
+      "name": {
+        "mk": "Muscat temjanika(semi-dry)",
+        "en": "Muscat Temjanika (Semi-Dry)"
+      },
+      "description": {
+        "mk": "Винарија",
+        "en": "Wine"
+      },
+      "price": "1350",
+      "categoryId": "wine",
+      "image": "",
+      "available": true,
+      "sortOrder": 6,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "wine-8",
+      "name": {
+        "mk": "Elegija chardonnay(dry)",
+        "en": "Elegija Chardonnay (Dry)"
+      },
+      "description": {
+        "mk": "Винарија",
+        "en": "Wine"
+      },
+      "price": "1300",
+      "categoryId": "wine",
+      "image": "",
+      "available": true,
+      "sortOrder": 7,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "wine-9",
+      "name": {
+        "mk": "Elegija traminer(dry)",
+        "en": "Elegija Traminer (Dry)"
+      },
+      "description": {
+        "mk": "Винарија",
+        "en": "Wine"
+      },
+      "price": "1300",
+      "categoryId": "wine",
+      "image": "",
+      "available": true,
+      "sortOrder": 8,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "wine-10",
+      "name": {
+        "mk": "Elegija zupljanka(dry)",
+        "en": "Elegija Zupljanka (Dry)"
+      },
+      "description": {
+        "mk": "Винарија",
+        "en": "Wine"
+      },
+      "price": "1300",
+      "categoryId": "wine",
+      "image": "",
+      "available": true,
+      "sortOrder": 9,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "wine-11",
+      "name": {
+        "mk": "Amphora cuvee(semi-dry)",
+        "en": "Amphora Cuvee (Semi-Dry)"
+      },
+      "description": {
+        "mk": "Винарија",
+        "en": "Wine"
+      },
+      "price": "900",
+      "categoryId": "wine",
+      "image": "",
+      "available": true,
+      "sortOrder": 10,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "wine-12",
+      "name": {
+        "mk": "Temjanika(dry)",
+        "en": "Temjanika (Dry)"
+      },
+      "description": {
+        "mk": "Винарија",
+        "en": "Wine"
+      },
+      "price": "1400",
+      "categoryId": "wine",
+      "image": "",
+      "available": true,
+      "sortOrder": 11,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "wine-13",
+      "name": {
+        "mk": "Chardonnay(dry)",
+        "en": "Chardonnay (Dry)"
+      },
+      "description": {
+        "mk": "Винарија",
+        "en": "Wine"
+      },
+      "price": "1400",
+      "categoryId": "wine",
+      "image": "",
+      "available": true,
+      "sortOrder": 12,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "wine-14",
+      "name": {
+        "mk": "Sauvignon blanc(dry)",
+        "en": "Sauvignon Blanc (Dry)"
+      },
+      "description": {
+        "mk": "Винарија",
+        "en": "Wine"
+      },
+      "price": "1400",
+      "categoryId": "wine",
+      "image": "",
+      "available": true,
+      "sortOrder": 13,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "wine-15",
+      "name": {
+        "mk": "Amfora Rose(dry)",
+        "en": "Amfora Rose (Dry)"
+      },
+      "description": {
+        "mk": "Винарија",
+        "en": "Wine"
+      },
+      "price": "900",
+      "categoryId": "wine",
+      "image": "",
+      "available": true,
+      "sortOrder": 14,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "wine-16",
+      "name": {
+        "mk": "Elegija syrah(dry)",
+        "en": "Elegija Syrah (Dry)"
+      },
+      "description": {
+        "mk": "Винарија",
+        "en": "Wine"
+      },
+      "price": "1200",
+      "categoryId": "wine",
+      "image": "",
+      "available": true,
+      "sortOrder": 15,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "wine-17",
+      "name": {
+        "mk": "Muscat rolinger(dry)",
+        "en": "Muscat Rolinger (Dry)"
+      },
+      "description": {
+        "mk": "Винарија",
+        "en": "Wine"
+      },
+      "price": "1250",
+      "categoryId": "wine",
+      "image": "",
+      "available": true,
+      "sortOrder": 16,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "wine-18",
+      "name": {
+        "mk": "Muscat rolinger red(semi-dry)",
+        "en": "Muscat Rolinger Red (Semi-Dry)"
+      },
+      "description": {
+        "mk": "Винарија",
+        "en": "Wine"
+      },
+      "price": "1250",
+      "categoryId": "wine",
+      "image": "",
+      "available": true,
+      "sortOrder": 17,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "coffee-and-tea-1",
+      "name": {
+        "mk": "Чај/Tea",
+        "en": "Tea"
+      },
+      "description": {
+        "mk": "Топли напитоци",
+        "en": "Hot Drinks"
+      },
+      "price": "80",
+      "categoryId": "coffee-and-tea",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "coffee-and-tea-2",
+      "name": {
+        "mk": "Еспресо/Espresso",
+        "en": "Espresso"
+      },
+      "description": {
+        "mk": "Топли напитоци",
+        "en": "Hot Drinks"
+      },
+      "price": "90",
+      "categoryId": "coffee-and-tea",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "coffee-and-tea-3",
+      "name": {
+        "mk": "Макијато/Macchiato",
+        "en": "Macchiato"
+      },
+      "description": {
+        "mk": "Топли напитоци",
+        "en": "Hot Drinks"
+      },
+      "price": "100",
+      "categoryId": "coffee-and-tea",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "coffee-and-tea-4",
+      "name": {
+        "mk": "Големо Макијато",
+        "en": "Large Macchiato"
+      },
+      "description": {
+        "mk": "Топли напитоци",
+        "en": "Hot Drinks"
+      },
+      "price": "110",
+      "categoryId": "coffee-and-tea",
+      "image": "",
+      "available": true,
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "coffee-and-tea-5",
+      "name": {
+        "mk": "Latte macchiato",
+        "en": "Latte macchiato"
+      },
+      "description": {
+        "mk": "Топли напитоци",
+        "en": "Hot Drinks"
+      },
+      "price": "160",
+      "categoryId": "coffee-and-tea",
+      "image": "",
+      "available": true,
+      "sortOrder": 4,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "coffee-and-tea-6",
+      "name": {
+        "mk": "Нес кафе",
+        "en": "Nescafe"
+      },
+      "description": {
+        "mk": "Топли напитоци",
+        "en": "Hot Drinks"
+      },
+      "price": "140",
+      "categoryId": "coffee-and-tea",
+      "image": "",
+      "available": true,
+      "sortOrder": 5,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "coffee-and-tea-7",
+      "name": {
+        "mk": "Капучино",
+        "en": "Cappuccino"
+      },
+      "description": {
+        "mk": "Топли напитоци",
+        "en": "Hot Drinks"
+      },
+      "price": "120",
+      "categoryId": "coffee-and-tea",
+      "image": "",
+      "available": true,
+      "sortOrder": 6,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "coffee-and-tea-8",
+      "name": {
+        "mk": "Ладно макијато",
+        "en": "Cold Macchiato"
+      },
+      "description": {
+        "mk": "Топли напитоци",
+        "en": "Hot Drinks"
+      },
+      "price": "110",
+      "categoryId": "coffee-and-tea",
+      "image": "",
+      "available": true,
+      "sortOrder": 7,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "coffee-and-tea-9",
+      "name": {
+        "mk": "Ирско кафе",
+        "en": "Irish Coffee"
+      },
+      "description": {
+        "mk": "Топли напитоци",
+        "en": "Hot Drinks"
+      },
+      "price": "260",
+      "categoryId": "coffee-and-tea",
+      "image": "",
+      "available": true,
+      "sortOrder": 8,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "coffee-and-tea-10",
+      "name": {
+        "mk": "Американо",
+        "en": "Americano"
+      },
+      "description": {
+        "mk": "Топли напитоци",
+        "en": "Hot Drinks"
+      },
+      "price": "120",
+      "categoryId": "coffee-and-tea",
+      "image": "",
+      "available": true,
+      "sortOrder": 9,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "coffee-and-tea-11",
+      "name": {
+        "mk": "Македонско кафе",
+        "en": "Macedonian Coffee"
+      },
+      "description": {
+        "mk": "Топли напитоци",
+        "en": "Hot Drinks"
+      },
+      "price": "90",
+      "categoryId": "coffee-and-tea",
+      "image": "",
+      "available": true,
+      "sortOrder": 10,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-1",
+      "name": {
+        "mk": "Лозова Жолта",
+        "en": "Yellow Rakija"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "120",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-2",
+      "name": {
+        "mk": "Лозова бела",
+        "en": "White Rakija"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "120",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-3",
+      "name": {
+        "mk": "Мастика",
+        "en": "Mastika"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "120",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-4",
+      "name": {
+        "mk": "Ракија Азбука",
+        "en": "Rakija azbuka"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "130",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-5",
+      "name": {
+        "mk": "Гордион амбер ракија",
+        "en": "Gordion Amber Rakija"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "160",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 4,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-6",
+      "name": {
+        "mk": "Бадел Вилијамс ракија",
+        "en": "Badel Williams Rakija"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "170",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 5,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-7",
+      "name": {
+        "mk": "Џин бадел",
+        "en": "Gin Badel"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "120",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 6,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-8",
+      "name": {
+        "mk": "Смидџин",
+        "en": "Smidgin"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "250",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 7,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-9",
+      "name": {
+        "mk": "Џин беефеатер",
+        "en": "Gin Beefeater"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "170",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 8,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-10",
+      "name": {
+        "mk": "Џин Гордонс",
+        "en": "Gin Gordons"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "190",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 9,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-11",
+      "name": {
+        "mk": "Џин пинк Гордонс",
+        "en": "Gin Pink Gordons"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "180",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 10,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-12",
+      "name": {
+        "mk": "Џин Бомбај",
+        "en": "Gin Bombay"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "240",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 11,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-13",
+      "name": {
+        "mk": "Водка бадел",
+        "en": "Vodka Badel"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "120",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 12,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-14",
+      "name": {
+        "mk": "Бејлис",
+        "en": "Baileys"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "180",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 13,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-15",
+      "name": {
+        "mk": "Фенејс",
+        "en": "Feneys"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "150",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 14,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-16",
+      "name": {
+        "mk": "Крушковац пеар ликер",
+        "en": "Krushkovac Pear Liqueur"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "140",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 15,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-17",
+      "name": {
+        "mk": "Текила",
+        "en": "Tequila"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "130",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 16,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-18",
+      "name": {
+        "mk": "Амарето",
+        "en": "Amaretto"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "150",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 17,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-19",
+      "name": {
+        "mk": "Корлат Шливовица",
+        "en": "Korlat Slivovitz"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "220",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 18,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-20",
+      "name": {
+        "mk": "Корлат мараска",
+        "en": "Korlat Maraska"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "220",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 19,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-21",
+      "name": {
+        "mk": "Шот",
+        "en": "Shot"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "100",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 20,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-22",
+      "name": {
+        "mk": "Смирноф",
+        "en": "Smirnoff"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "160",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 21,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-23",
+      "name": {
+        "mk": "Џек Даниелс",
+        "en": "Jack Daniels"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "280",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 22,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-24",
+      "name": {
+        "mk": "Џемјсон",
+        "en": "Jameson"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "180",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 23,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-25",
+      "name": {
+        "mk": "Џејмсон Блек",
+        "en": "Jameson Black"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "290",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 24,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-26",
+      "name": {
+        "mk": "Џони Ред",
+        "en": "Johnny Red"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "160",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 25,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-27",
+      "name": {
+        "mk": "Џони Блек",
+        "en": "Johnny Black"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "260",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 26,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-28",
+      "name": {
+        "mk": "4 Рози",
+        "en": "4 Roses"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "200",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 27,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-29",
+      "name": {
+        "mk": "Вилијам Пеел",
+        "en": "William Peel"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "150",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 28,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-30",
+      "name": {
+        "mk": "Рум Морган",
+        "en": "Rum Morgan"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "160",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 29,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-31",
+      "name": {
+        "mk": "Јегермајстер",
+        "en": "Jagermeister"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "210",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 30,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-32",
+      "name": {
+        "mk": "Пелинковац бадел",
+        "en": "Pelinkovac Badel"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "120",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 31,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-33",
+      "name": {
+        "mk": "Пелинковац антик",
+        "en": "Pelinkovac Antik"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "170",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 32,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-34",
+      "name": {
+        "mk": "Коњак бадел",
+        "en": "Cognac Badel"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "120",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 33,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-35",
+      "name": {
+        "mk": "Коњак бадел блек",
+        "en": "Cognac Badel Black"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "160",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 34,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-36",
+      "name": {
+        "mk": "Рум бадел",
+        "en": "Rum Badel"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "120",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 35,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-37",
+      "name": {
+        "mk": "Шток 84",
+        "en": "Stock 84"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "150",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 36,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-38",
+      "name": {
+        "mk": "Текила олмека",
+        "en": "Tequila Olmeca"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "170",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 37,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-39",
+      "name": {
+        "mk": "Аперол",
+        "en": "Aperol"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "160",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 38,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-40",
+      "name": {
+        "mk": "Корлат лоза",
+        "en": "Korlat Lozova"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "220",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 39,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "alcoholic-drinks-41",
+      "name": {
+        "mk": "Кампари",
+        "en": "Campari"
+      },
+      "description": {
+        "mk": "Алкохолни пијалоци",
+        "en": "Alcoholic beverages"
+      },
+      "price": "160",
+      "categoryId": "alcoholic-drinks",
+      "image": "",
+      "available": true,
+      "sortOrder": 40,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "salads-1",
+      "name": {
+        "mk": "Шопска Салата",
+        "en": "Shopska Salad"
+      },
+      "description": {
+        "mk": "Домати, краставица , кромид , сирење",
+        "en": "Tomato, cucumber, onion, cheese"
+      },
+      "price": "220",
+      "categoryId": "salads",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "salads-2",
+      "name": {
+        "mk": "Егејска салата",
+        "en": "Aegean Salad"
+      },
+      "description": {
+        "mk": "Домати, краставица, кромид кругови, сирење на коцки, оригано",
+        "en": "Tomato, cucumber, onion rings, cubed cheese, oregano"
+      },
+      "price": "220",
+      "categoryId": "salads",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "salads-3",
+      "name": {
+        "mk": "Ракија салата",
+        "en": "Rakija Salad"
+      },
+      "description": {
+        "mk": "Зелка, краставица, маслинки",
+        "en": "Cabbage, cucumber, olives"
+      },
+      "price": "170",
+      "categoryId": "salads",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "salads-4",
+      "name": {
+        "mk": "Македонска салата",
+        "en": "Macedonian Salad"
+      },
+      "description": {
+        "mk": "Домати, кромид, печени пиперки",
+        "en": "Tomato, onion, roasted peppers"
+      },
+      "price": "200",
+      "categoryId": "salads",
+      "image": "",
+      "available": true,
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "salads-5",
+      "name": {
+        "mk": "Мешана салата",
+        "en": "Mixed Salad"
+      },
+      "description": {
+        "mk": "Цвекло, морков, краставица, домат, зелка",
+        "en": "Beetroot, carrot, cucumber, tomato, cabbage"
+      },
+      "price": "190",
+      "categoryId": "salads",
+      "image": "",
+      "available": true,
+      "sortOrder": 4,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "salads-6",
+      "name": {
+        "mk": "Цезар салата",
+        "en": "Caesar Salad"
+      },
+      "description": {
+        "mk": "Марула, пилешко, кубети, домати, пармезан, прелив",
+        "en": "Lettuce, chicken, croutons, tomato, parmesan, dressing"
+      },
+      "price": "250",
+      "categoryId": "salads",
+      "image": "",
+      "available": true,
+      "sortOrder": 5,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "salads-7",
+      "name": {
+        "mk": "Туна салата",
+        "en": "Tuna Salad"
+      },
+      "description": {
+        "mk": "Марула, туна, пченка, кромид, маслинки",
+        "en": "Lettuce, tuna, corn, onion, olives"
+      },
+      "price": "260",
+      "categoryId": "salads",
+      "image": "",
+      "available": true,
+      "sortOrder": 6,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "salads-8",
+      "name": {
+        "mk": "Салата од морски плодови",
+        "en": "Seafood Salad"
+      },
+      "description": {
+        "mk": "Марула, морски плодови, авокадо, краставица, домати, прелив со сенф и лимон",
+        "en": "Lettuce, seafood, avocado, cucumber, tomato, mustard and lemon dressing"
+      },
+      "price": "360",
+      "categoryId": "salads",
+      "image": "",
+      "available": true,
+      "sortOrder": 7,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "food-boards-1",
+      "name": {
+        "mk": "МЕШАНА ДАСКА (4 ЛИЦА)",
+        "en": "Mixed Board (4 Persons)"
+      },
+      "description": {
+        "mk": "5 ќебапи, плескавица 100г, пилешки стек 100г, сланина 100г, колбас, пилешки увијач, пилешки прсти 150г, поховани зденки, сирење на скара 150г, помфрит, сос",
+        "en": "5 kebabs, 100g patty, 100g chicken steak, 100g bacon, sausage, chicken wrap, 150g chicken fingers, fried zdenka, 150g grilled cheese, fries, sauce"
+      },
+      "price": "1350",
+      "categoryId": "food-boards",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "food-boards-2",
+      "name": {
+        "mk": "ВИНСКА ДАСКА",
+        "en": "Wine Board"
+      },
+      "description": {
+        "mk": "Горгонзола, чаден кашкавал, домашно кравјо сирење, овчо сирење, кашкавал, биено сирење, сланина, мортадела, пршута",
+        "en": "Gorgonzola, smoked yellow cheese, homemade cow cheese, sheep cheese, yellow cheese, beaten cheese, bacon, mortadella, prosciutto"
+      },
+      "price": "1650",
+      "categoryId": "food-boards",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "food-boards-3",
+      "name": {
+        "mk": "МАКЕДОНСКА МЕЗЕ ДАСКА",
+        "en": "Macedonian Meze Board"
+      },
+      "description": {
+        "mk": "Ајвар, лутеница, макало, тиквици на скара, домашно сирење 200г, леб на скара",
+        "en": "Ajvar, lutenica, garlic dip, grilled zucchini, 200g homemade cheese, grilled bread"
+      },
+      "price": "890",
+      "categoryId": "food-boards",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "breakfast-and-brunch-1",
+      "name": {
+        "mk": "Авокадо Тортиља",
+        "en": "Avocado Tortilla"
+      },
+      "description": {
+        "mk": "2 јајца, тортиља, намаз од авокадо, домат, павлака",
+        "en": "2 eggs, tortilla, avocado spread, tomato, sour cream"
+      },
+      "price": "250",
+      "categoryId": "breakfast-and-brunch",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "breakfast-and-brunch-2",
+      "name": {
+        "mk": "Охридска кајгана",
+        "en": "Ohrid Omelette"
+      },
+      "description": {
+        "mk": "3 јајца, домати, печени пиперки, сирење",
+        "en": "3 eggs, tomatoes, roasted peppers, cheese"
+      },
+      "price": "240",
+      "categoryId": "breakfast-and-brunch",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "breakfast-and-brunch-3",
+      "name": {
+        "mk": "Јајца на око со сланина",
+        "en": "Fried Eggs with Bacon"
+      },
+      "description": {
+        "mk": "3 јајца, 100г сланина, леб",
+        "en": "3 eggs, 100g bacon, bread"
+      },
+      "price": "230",
+      "categoryId": "breakfast-and-brunch",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "breakfast-and-brunch-4",
+      "name": {
+        "mk": "Утринска кеседиља",
+        "en": "Morning Quesadilla"
+      },
+      "description": {
+        "mk": "Тортиља, кашвакал, чедар, 1 јаце на око, сланина, домат",
+        "en": "Tortilla, yellow cheese, cheddar, 1 fried egg, bacon, tomato"
+      },
+      "price": "260",
+      "categoryId": "breakfast-and-brunch",
+      "image": "",
+      "available": true,
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "breakfast-and-brunch-5",
+      "name": {
+        "mk": "Доручек Лихнидија",
+        "en": "Lihnidia Breakfast"
+      },
+      "description": {
+        "mk": "Пржени лепчиња со јајце, кашкавал, сланина, колбас, домашно кравјо сирење, ајвар",
+        "en": "Fried bread with eggs, yellow cheese, bacon, sausage, homemade cow cheese, ajvar"
+      },
+      "price": "360",
+      "categoryId": "breakfast-and-brunch",
+      "image": "",
+      "available": true,
+      "sortOrder": 4,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "breakfast-and-brunch-6",
+      "name": {
+        "mk": "Омлет",
+        "en": "Omelette"
+      },
+      "description": {
+        "mk": "Ваша комбинација по избор",
+        "en": "Your combination of choice"
+      },
+      "price": "250",
+      "categoryId": "breakfast-and-brunch",
+      "image": "",
+      "available": true,
+      "sortOrder": 5,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "breakfast-and-brunch-7",
+      "name": {
+        "mk": "Јајца на око со шунка",
+        "en": "Fried Eggs with Ham"
+      },
+      "description": {
+        "mk": "3 јајца, 100г шунка, леб",
+        "en": "3 eggs, 100g ham, bread"
+      },
+      "price": "220",
+      "categoryId": "breakfast-and-brunch",
+      "image": "",
+      "available": true,
+      "sortOrder": 6,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "breakfast-and-brunch-8",
+      "name": {
+        "mk": "Чоко тост",
+        "en": "Choco Toast"
+      },
+      "description": {
+        "mk": "Путер од кикиритки, нутела, мед, сезонско овошје",
+        "en": "Peanut butter, Nutella, honey, seasonal fruit"
+      },
+      "price": "190",
+      "categoryId": "breakfast-and-brunch",
+      "image": "",
+      "available": true,
+      "sortOrder": 7,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "breakfast-and-brunch-9",
+      "name": {
+        "mk": "Рибна чорба",
+        "en": "Fish stew"
+      },
+      "description": {
+        "mk": "Прилози и доручек",
+        "en": "Side dishes and breakfast"
+      },
+      "price": "240",
+      "categoryId": "breakfast-and-brunch",
+      "image": "",
+      "available": true,
+      "sortOrder": 8,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "breakfast-and-brunch-10",
+      "name": {
+        "mk": "Телешка чорба",
+        "en": "Veal stew"
+      },
+      "description": {
+        "mk": "Прилози и доручек",
+        "en": "Side dishes and breakfast"
+      },
+      "price": "230",
+      "categoryId": "breakfast-and-brunch",
+      "image": "",
+      "available": true,
+      "sortOrder": 9,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "minced-meat-dishes-1",
+      "name": {
+        "mk": "Плескавица 250г.",
+        "en": "Patty 250g."
+      },
+      "description": {
+        "mk": "Јадења од мелено месо",
+        "en": "Minced meat dishes"
+      },
+      "price": "280",
+      "categoryId": "minced-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "minced-meat-dishes-2",
+      "name": {
+        "mk": "Шарска плескавица 350г.",
+        "en": "Sharska Patty 350g."
+      },
+      "description": {
+        "mk": "Мелено месо 250г, кашкавал 100г",
+        "en": "Minced meat 250g, yellow cheese 100g"
+      },
+      "price": "320",
+      "categoryId": "minced-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "minced-meat-dishes-3",
+      "name": {
+        "mk": "Ќебапи со кајмак",
+        "en": "Kebapi with Kaymak"
+      },
+      "description": {
+        "mk": "Јадења од мелено месо",
+        "en": "Minced meat dishes"
+      },
+      "price": "360",
+      "categoryId": "minced-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "minced-meat-dishes-4",
+      "name": {
+        "mk": "Ќофте во доматен сос",
+        "en": "Kofte in Tomato Sauce"
+      },
+      "description": {
+        "mk": "Мелено месо 250г, пелати сос, пармнезан, босилек",
+        "en": "Мелено месо 250г, пелати сос, пармнезан, босилек"
+      },
+      "price": "340",
+      "categoryId": "minced-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "minced-meat-dishes-5",
+      "name": {
+        "mk": "Плескавица 1кг со сос од кашкавал",
+        "en": "Patty 1kg with Cheese Sauce"
+      },
+      "description": {
+        "mk": "Јадења од мелено месо",
+        "en": "Minced meat dishes"
+      },
+      "price": "950",
+      "categoryId": "minced-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 4,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "minced-meat-dishes-6",
+      "name": {
+        "mk": "Полнета плескавица",
+        "en": "Stuffed Patty"
+      },
+      "description": {
+        "mk": "Мелено месо 300г, кашкавал, зденка, печурки, шунка",
+        "en": "Мелено месо 300г, кашкавал, зденка, печурки, шунка"
+      },
+      "price": "380",
+      "categoryId": "minced-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 5,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "minced-meat-dishes-7",
+      "name": {
+        "mk": "Ќебапи",
+        "en": "Kebabs"
+      },
+      "description": {
+        "mk": "Јадења од мелено месо",
+        "en": "Minced meat dishes"
+      },
+      "price": "320",
+      "categoryId": "minced-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 6,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "minced-meat-dishes-8",
+      "name": {
+        "mk": "Лихнидија плескавица 500г",
+        "en": "Lihnidia Patty 500g"
+      },
+      "description": {
+        "mk": "Мелено месо 300г, сланина 100г, кајмак, јајце",
+        "en": "Minced meat 300g, bacon 100g, kaymak, egg"
+      },
+      "price": "390",
+      "categoryId": "minced-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 7,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "veal-meat-dishes-1",
+      "name": {
+        "mk": "Бифтек на путер и рузмарин 250г",
+        "en": "Beef Steak with Butter and Rosemary 250g"
+      },
+      "description": {
+        "mk": "Јадења од телешко месо",
+        "en": "Veal dishes"
+      },
+      "price": "1150",
+      "categoryId": "veal-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "veal-meat-dishes-2",
+      "name": {
+        "mk": "Бифтек со јајце 250г",
+        "en": "Beef Steak with Egg 250g"
+      },
+      "description": {
+        "mk": "Јадења од телешко месо",
+        "en": "Veal dishes"
+      },
+      "price": "1220",
+      "categoryId": "veal-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "veal-meat-dishes-3",
+      "name": {
+        "mk": "Телешка тава 250г",
+        "en": "Veal Tava 250g"
+      },
+      "description": {
+        "mk": "Телешко месо 200г, кромид, домат, пиперка",
+        "en": "Veal meat 200g, onion, tomato, pepper"
+      },
+      "price": "850",
+      "categoryId": "veal-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "veal-meat-dishes-4",
+      "name": {
+        "mk": "Бифтек во сос од бибер во зрна 250г",
+        "en": "Beef Steak in Pepper Sauce 250g"
+      },
+      "description": {
+        "mk": "Јадења од телешко месо",
+        "en": "Veal dishes"
+      },
+      "price": "1250",
+      "categoryId": "veal-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "pork-meat-dishes-1",
+      "name": {
+        "mk": "Свинско филе со кашкавал и печурки 200г",
+        "en": "Pork Fillet with Cheese and Mushrooms 200g"
+      },
+      "description": {
+        "mk": "Јадења од свинско месо",
+        "en": "Pork dishes"
+      },
+      "price": "390",
+      "categoryId": "pork-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "pork-meat-dishes-2",
+      "name": {
+        "mk": "Каре во скара сос и сусам 200г",
+        "en": "Kare in Grilled Sauce and Sesame 200g"
+      },
+      "description": {
+        "mk": "Јадења од свинско месо",
+        "en": "Pork dishes"
+      },
+      "price": "350",
+      "categoryId": "pork-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "pork-meat-dishes-3",
+      "name": {
+        "mk": "Вешалица 200г",
+        "en": "Hanger/Vešalica 200g"
+      },
+      "description": {
+        "mk": "Јадења од свинско месо",
+        "en": "Pork dishes"
+      },
+      "price": "370",
+      "categoryId": "pork-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "pork-meat-dishes-4",
+      "name": {
+        "mk": "Домашен колбас 250г",
+        "en": "Homemade Sausage 250g"
+      },
+      "description": {
+        "mk": "Јадења од свинско месо",
+        "en": "Pork dishes"
+      },
+      "price": "330",
+      "categoryId": "pork-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "pork-meat-dishes-5",
+      "name": {
+        "mk": "Ребро 300г",
+        "en": "Rib 300g"
+      },
+      "description": {
+        "mk": "Јадења од свинско месо",
+        "en": "Pork dishes"
+      },
+      "price": "380",
+      "categoryId": "pork-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 4,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "pork-meat-dishes-6",
+      "name": {
+        "mk": "Коленица 1кг",
+        "en": "Pork Hock/Knee 1kg"
+      },
+      "description": {
+        "mk": "Јадења од свинско месо",
+        "en": "Pork dishes"
+      },
+      "price": "990",
+      "categoryId": "pork-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 5,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "pork-meat-dishes-7",
+      "name": {
+        "mk": "Сланина 200г",
+        "en": "Bacon 200g"
+      },
+      "description": {
+        "mk": "Јадења од свинско месо",
+        "en": "Pork dishes"
+      },
+      "price": "340",
+      "categoryId": "pork-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 6,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "chicken-meat-dishes-1",
+      "name": {
+        "mk": "Пилешко Лихнидија",
+        "en": "Lihnidia Chicken"
+      },
+      "description": {
+        "mk": "Пилешко филе 200г, сланина, маслиново масло, пармезан, путер, сушен домат, оригано, мајчина душица, гарнир",
+        "en": "Chicken fillet 200g, bacon, olive oil, parmesan, butter, sun-dried tomato, oregano, thyme, garnish"
+      },
+      "price": "360",
+      "categoryId": "chicken-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "chicken-meat-dishes-2",
+      "name": {
+        "mk": "Пилешки стек на скара 200г",
+        "en": "Grilled Chicken Steak 200g"
+      },
+      "description": {
+        "mk": "Јадења од пилешко месо",
+        "en": "Chicken dishes"
+      },
+      "price": "260",
+      "categoryId": "chicken-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "chicken-meat-dishes-3",
+      "name": {
+        "mk": "Крцкав пилешки стек 250г",
+        "en": "Crispy Chicken Steak 250g"
+      },
+      "description": {
+        "mk": "Јадења од пилешко месо",
+        "en": "Chicken dishes"
+      },
+      "price": "280",
+      "categoryId": "chicken-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "chicken-meat-dishes-4",
+      "name": {
+        "mk": "Пилешки стек на азсики начин 250г",
+        "en": "Chicken Steak in Asian Style 250g"
+      },
+      "description": {
+        "mk": "Тиквици, печурки, кромид, бело вино, кари",
+        "en": "Zucchini, mushrooms, onion, white wine, curry"
+      },
+      "price": "290",
+      "categoryId": "chicken-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "chicken-meat-dishes-5",
+      "name": {
+        "mk": "Пилешки копанчиња во скара сос 500г",
+        "en": "Grilled Chicken Drumsticks in Sauce 500g"
+      },
+      "description": {
+        "mk": "Јадења од пилешко месо",
+        "en": "Chicken dishes"
+      },
+      "price": "280",
+      "categoryId": "chicken-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 4,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "chicken-meat-dishes-6",
+      "name": {
+        "mk": "Пилешки прсти 300г",
+        "en": "Chicken Fingers 300g"
+      },
+      "description": {
+        "mk": "Јадења од пилешко месо",
+        "en": "Chicken dishes"
+      },
+      "price": "320",
+      "categoryId": "chicken-meat-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 5,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "tava-dishes-1",
+      "name": {
+        "mk": "Селско месо",
+        "en": "Village Meat"
+      },
+      "description": {
+        "mk": "Свинско месо, пилешко месо, кашкавал, печурки, кромид, лук, пиперка, домат",
+        "en": "Pork, chicken, cheese, mushrooms, onion, garlic, bell pepper, tomato"
+      },
+      "price": "440",
+      "categoryId": "tava-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "tava-dishes-2",
+      "name": {
+        "mk": "Тава Лихнидија",
+        "en": "Lihnidia Pan"
+      },
+      "description": {
+        "mk": "Свинско месо,пилешко месо,сланина,домат,пиперка,кромид,лук,буковка,печурки,чаден кашкавал",
+        "en": "Pork, chicken, bacon, tomato, bell pepper, onion, garlic, champignon, smoked cheese"
+      },
+      "price": "480",
+      "categoryId": "tava-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "tava-dishes-3",
+      "name": {
+        "mk": "Тавче гравче",
+        "en": "Beans in a Pan/Tavche gravche"
+      },
+      "description": {
+        "mk": "Јадења во тава",
+        "en": "Dishes in a pan"
+      },
+      "price": "250",
+      "categoryId": "tava-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "tava-dishes-4",
+      "name": {
+        "mk": "Тавче гравче со плескавица/колбас",
+        "en": "Beans in a Pan/Tavche gravche with Steak/Sausage"
+      },
+      "description": {
+        "mk": "Јадења во тава",
+        "en": "Dishes in a pan"
+      },
+      "price": "320",
+      "categoryId": "tava-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "tava-dishes-5",
+      "name": {
+        "mk": "Печурки со сланина и кашкавал",
+        "en": "Mushrooms with Bacon and Cheese"
+      },
+      "description": {
+        "mk": "Јадења во тава",
+        "en": "Dishes in a pan"
+      },
+      "price": "370",
+      "categoryId": "tava-dishes",
+      "image": "",
+      "available": true,
+      "sortOrder": 4,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "burgers-1",
+      "name": {
+        "mk": "Хамбургер",
+        "en": "Hamburger"
+      },
+      "description": {
+        "mk": "150г мелено месо, марула, зелка, краставица, кромид, помфрит",
+        "en": "150g minced meat, lettuce, cabbage, cucumber, onion, fries"
+      },
+      "price": "240",
+      "categoryId": "burgers",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "burgers-2",
+      "name": {
+        "mk": "Чикенбургер",
+        "en": "Chicken Burger"
+      },
+      "description": {
+        "mk": "150г пилешко месо, марула, зелка, краставица, помфрит",
+        "en": "150g chicken, lettuce, cabbage, cucumber, fries"
+      },
+      "price": "260",
+      "categoryId": "burgers",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "burgers-3",
+      "name": {
+        "mk": "Чаден бургер",
+        "en": "Smoked Burger"
+      },
+      "description": {
+        "mk": "150г мелено месо, чаден кашкавал, сланина, марула, зелка, краставица, кромид, бургер сос",
+        "en": "150g minced meat, smoked cheese, bacon, lettuce, cabbage, cucumber, onion, burger sauce"
+      },
+      "price": "320",
+      "categoryId": "burgers",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "burgers-4",
+      "name": {
+        "mk": "Блу Чикенбургер",
+        "en": "Blue Chicken Burger"
+      },
+      "description": {
+        "mk": "150г пилешко месо, горгонзола сос, марула, зелка, краставица, помфрит, сос",
+        "en": "150g chicken, gorgonzola sauce, lettuce, cabbage, cucumber, fries, sauce"
+      },
+      "price": "310",
+      "categoryId": "burgers",
+      "image": "",
+      "available": true,
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "risotto-and-pasta-1",
+      "name": {
+        "mk": "Рижото со врган",
+        "en": "Risotto with Porcini"
+      },
+      "description": {
+        "mk": "Ориз, врган, лук и кромид, бело вино, млеко, путер, пармезан",
+        "en": "Rice, porcini mushrooms, onion, white wine, milk, butter, parmesan"
+      },
+      "price": "420",
+      "categoryId": "risotto-and-pasta",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "risotto-and-pasta-2",
+      "name": {
+        "mk": "Шпагети карбонара",
+        "en": "Шпагети карбонара"
+      },
+      "description": {
+        "mk": "Шпагети, сланина, пармезан, жолчка од јајце, бибер",
+        "en": "Spaghetti, bacon, parmesan, egg yolk, pepper"
+      },
+      "price": "380",
+      "categoryId": "risotto-and-pasta",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "risotto-and-pasta-3",
+      "name": {
+        "mk": "Рижото со горгонзола",
+        "en": "Risotto with Gorgonzola"
+      },
+      "description": {
+        "mk": "Ориз, путер, маслиново масло, бело вино, горгонзола",
+        "en": "Rice, butter, olive oil, white wine, gorgonzola"
+      },
+      "price": "390",
+      "categoryId": "risotto-and-pasta",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "risotto-and-pasta-4",
+      "name": {
+        "mk": "Рижото со морски плодови",
+        "en": "Risotto with Seafood"
+      },
+      "description": {
+        "mk": "Ориз, школки, ракчиња, лук и кромид, маслиново масло, бело вино, копар",
+        "en": "Rice, shells, shrimp, onion, olive oil, white wine, dill"
+      },
+      "price": "490",
+      "categoryId": "risotto-and-pasta",
+      "image": "",
+      "available": true,
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "risotto-and-pasta-5",
+      "name": {
+        "mk": "Тортелини со горгонзола и фстаци",
+        "en": "Tortellini with Gorgonzola and Pistachios"
+      },
+      "description": {
+        "mk": "Ориз, пустер, маслиново масло, бело вино, горгонзола",
+        "en": "Rice, pistachios, olive oil, white wine, gorgonzola"
+      },
+      "price": "370",
+      "categoryId": "risotto-and-pasta",
+      "image": "",
+      "available": true,
+      "sortOrder": 4,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "risotto-and-pasta-6",
+      "name": {
+        "mk": "Шпагети со морски плодови",
+        "en": "Spaghetti with Seafood"
+      },
+      "description": {
+        "mk": "Школки, ракчиња, кромид, лук, маслиново масло, магданос, копер, бело вино, домат",
+        "en": "Shells, shrimp, onion, garlic, olive oil, parsley, dill"
+      },
+      "price": "460",
+      "categoryId": "risotto-and-pasta",
+      "image": "",
+      "available": true,
+      "sortOrder": 5,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "specialities-1",
+      "name": {
+        "mk": "Брускети со домат,моцарела и песто",
+        "en": "Bruschetta with Tomato, Mozzarella, and Pesto"
+      },
+      "description": {
+        "mk": "Предјадења",
+        "en": "Appetizers"
+      },
+      "price": "220",
+      "categoryId": "specialities",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "specialities-2",
+      "name": {
+        "mk": "Сирење на скара 200г",
+        "en": "Grilled Cheese 200g"
+      },
+      "description": {
+        "mk": "Предјадења",
+        "en": "Appetizers"
+      },
+      "price": "240",
+      "categoryId": "specialities",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "specialities-3",
+      "name": {
+        "mk": "Печурки на путер 250г",
+        "en": "Mushrooms in Butter 250g"
+      },
+      "description": {
+        "mk": "Предјадења",
+        "en": "Appetizers"
+      },
+      "price": "240",
+      "categoryId": "specialities",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "specialities-4",
+      "name": {
+        "mk": "Чипс од сланина 200г",
+        "en": "Bacon Chips 200g"
+      },
+      "description": {
+        "mk": "Предјадења",
+        "en": "Appetizers"
+      },
+      "price": "290",
+      "categoryId": "specialities",
+      "image": "",
+      "available": true,
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "specialities-5",
+      "name": {
+        "mk": "Полнета пиперка со кајмак",
+        "en": "Stuffed Pepper with Kaymak"
+      },
+      "description": {
+        "mk": "Пиперка, кајмак, јајце, кашкавал",
+        "en": "Pepper, kaymak, egg, cheese"
+      },
+      "price": "170",
+      "categoryId": "specialities",
+      "image": "",
+      "available": true,
+      "sortOrder": 4,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "specialities-6",
+      "name": {
+        "mk": "Лепчиња со лук",
+        "en": "Garlic Bread"
+      },
+      "description": {
+        "mk": "Предјадења",
+        "en": "Appetizers"
+      },
+      "price": "170",
+      "categoryId": "specialities",
+      "image": "",
+      "available": true,
+      "sortOrder": 5,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "specialities-7",
+      "name": {
+        "mk": "Лепиња со кајмак",
+        "en": "Bread with Kaymak"
+      },
+      "description": {
+        "mk": "Предјадења",
+        "en": "Appetizers"
+      },
+      "price": "140",
+      "categoryId": "specialities",
+      "image": "",
+      "available": true,
+      "sortOrder": 6,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "specialities-8",
+      "name": {
+        "mk": "Тиквици на скара 200г",
+        "en": "Grilled Zucchini 200g"
+      },
+      "description": {
+        "mk": "Предјадења",
+        "en": "Appetizers"
+      },
+      "price": "180",
+      "categoryId": "specialities",
+      "image": "",
+      "available": true,
+      "sortOrder": 7,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "specialities-9",
+      "name": {
+        "mk": "Макало од лук",
+        "en": "Garlic Dip/Makalo"
+      },
+      "description": {
+        "mk": "Предјадења",
+        "en": "Appetizers"
+      },
+      "price": "140",
+      "categoryId": "specialities",
+      "image": "",
+      "available": true,
+      "sortOrder": 8,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "specialities-10",
+      "name": {
+        "mk": "Ајвар",
+        "en": "Ajvar"
+      },
+      "description": {
+        "mk": "Предјадења",
+        "en": "Appetizers"
+      },
+      "price": "140",
+      "categoryId": "specialities",
+      "image": "",
+      "available": true,
+      "sortOrder": 9,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "specialities-11",
+      "name": {
+        "mk": "Биено сирење со сланина 150г",
+        "en": "Biene Cheese with Bacon 150g"
+      },
+      "description": {
+        "mk": "Предјадења",
+        "en": "Appetizers"
+      },
+      "price": "280",
+      "categoryId": "specialities",
+      "image": "",
+      "available": true,
+      "sortOrder": 10,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "specialities-12",
+      "name": {
+        "mk": "Домашно кравјо сирење 200г",
+        "en": "Homemade Cow Cheese 200g"
+      },
+      "description": {
+        "mk": "Предјадења",
+        "en": "Appetizers"
+      },
+      "price": "250",
+      "categoryId": "specialities",
+      "image": "",
+      "available": true,
+      "sortOrder": 11,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "specialities-13",
+      "name": {
+        "mk": "Полнети печурки",
+        "en": "Stuffed Mushrooms"
+      },
+      "description": {
+        "mk": "Печурки, кашкавал, свински врат",
+        "en": "Mushrooms, cheese, pork neck"
+      },
+      "price": "260",
+      "categoryId": "specialities",
+      "image": "",
+      "available": true,
+      "sortOrder": 12,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "specialities-14",
+      "name": {
+        "mk": "Топено сирење 300г",
+        "en": "Melted Cheese 300g"
+      },
+      "description": {
+        "mk": "Фета сирење, доматен сос, павлака, сланина, кашкавал",
+        "en": "Feta cheese, tomato sauce, sour cream, bacon, cheese"
+      },
+      "price": "270",
+      "categoryId": "specialities",
+      "image": "",
+      "available": true,
+      "sortOrder": 13,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "specialities-15",
+      "name": {
+        "mk": "Похован кашкавал 100г",
+        "en": "Fried Cheese 100g"
+      },
+      "description": {
+        "mk": "Предјадења",
+        "en": "Appetizers"
+      },
+      "price": "170",
+      "categoryId": "specialities",
+      "image": "",
+      "available": true,
+      "sortOrder": 14,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "specialities-16",
+      "name": {
+        "mk": "Поховани зденки 150г",
+        "en": "Fried Zdenki 150g"
+      },
+      "description": {
+        "mk": "Предјадења",
+        "en": "Appetizers"
+      },
+      "price": "180",
+      "categoryId": "specialities",
+      "image": "",
+      "available": true,
+      "sortOrder": 15,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "specialities-17",
+      "name": {
+        "mk": "Похован кромид 200г",
+        "en": "Fried Onion 200g"
+      },
+      "description": {
+        "mk": "Предјадења",
+        "en": "Appetizers"
+      },
+      "price": "240",
+      "categoryId": "specialities",
+      "image": "",
+      "available": true,
+      "sortOrder": 16,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "specialities-18",
+      "name": {
+        "mk": "Лутеница",
+        "en": "Lutenica"
+      },
+      "description": {
+        "mk": "Предјадења",
+        "en": "Appetizers"
+      },
+      "price": "140",
+      "categoryId": "specialities",
+      "image": "",
+      "available": true,
+      "sortOrder": 17,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "fish-1",
+      "name": {
+        "mk": "Пастрмка 1кг.",
+        "en": "Trout 1kg."
+      },
+      "description": {
+        "mk": "Риба",
+        "en": "Fish"
+      },
+      "price": "1200",
+      "categoryId": "fish",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "fish-2",
+      "name": {
+        "mk": "Пастрмка на охридски начин 1кг.",
+        "en": "Trout in Ohrid Style 1kg."
+      },
+      "description": {
+        "mk": "Риба",
+        "en": "Fish"
+      },
+      "price": "1600",
+      "categoryId": "fish",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "fish-3",
+      "name": {
+        "mk": "Лосос во сос од бело вино 1кг.",
+        "en": "Salmon in White Wine Sauce 1kg."
+      },
+      "description": {
+        "mk": "Риба",
+        "en": "Fish"
+      },
+      "price": "1350",
+      "categoryId": "fish",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "fish-4",
+      "name": {
+        "mk": "Кременадли од крап 1кг.",
+        "en": "Carp Chops 1kg."
+      },
+      "description": {
+        "mk": "Риба",
+        "en": "Fish"
+      },
+      "price": "1400",
+      "categoryId": "fish",
+      "image": "",
+      "available": true,
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "fish-5",
+      "name": {
+        "mk": "Печен крап со зеленчук 1кг. по нарачка",
+        "en": "Baked Carp with Vegetables 1kg (by order)"
+      },
+      "description": {
+        "mk": "Риба",
+        "en": "Fish"
+      },
+      "price": "1550",
+      "categoryId": "fish",
+      "image": "",
+      "available": true,
+      "sortOrder": 4,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "fish-6",
+      "name": {
+        "mk": "Белвица 1кг.",
+        "en": "Belvica 1kg."
+      },
+      "description": {
+        "mk": "Риба",
+        "en": "Fish"
+      },
+      "price": "2400",
+      "categoryId": "fish",
+      "image": "",
+      "available": true,
+      "sortOrder": 5,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "desserts-1",
+      "name": {
+        "mk": "Палачинка со нутела,плазма и банана",
+        "en": "Pancake with Nutella, Plazma, and Banana"
+      },
+      "description": {
+        "mk": "Десерти",
+        "en": "Desserts"
+      },
+      "price": "180",
+      "categoryId": "desserts",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "desserts-2",
+      "name": {
+        "mk": "Чоколаден мус",
+        "en": "Chocolate Mousse"
+      },
+      "description": {
+        "mk": "Десерти",
+        "en": "Desserts"
+      },
+      "price": "160",
+      "categoryId": "desserts",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "desserts-3",
+      "name": {
+        "mk": "Овошна салата со сезонско овошје",
+        "en": "Fruit Salad with Seasonal Fruit"
+      },
+      "description": {
+        "mk": "Десерти",
+        "en": "Desserts"
+      },
+      "price": "220",
+      "categoryId": "desserts",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "desserts-4",
+      "name": {
+        "mk": "Баклава",
+        "en": "Baklava"
+      },
+      "description": {
+        "mk": "Десерти",
+        "en": "Desserts"
+      },
+      "price": "170",
+      "categoryId": "desserts",
+      "image": "",
+      "available": true,
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "additives-1",
+      "name": {
+        "mk": "Пиперка парче",
+        "en": "Pepper (piece)"
+      },
+      "description": {
+        "mk": "Додатоци",
+        "en": "Sides"
+      },
+      "price": "50",
+      "categoryId": "additives",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "additives-2",
+      "name": {
+        "mk": "Лута пиперка парче",
+        "en": "Spicy Pepper (piece)"
+      },
+      "description": {
+        "mk": "Додатоци",
+        "en": "Sides"
+      },
+      "price": "50",
+      "categoryId": "additives",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "additives-3",
+      "name": {
+        "mk": "Нафора со сирење",
+        "en": "Bread with Cheese"
+      },
+      "description": {
+        "mk": "Додатоци",
+        "en": "Sides"
+      },
+      "price": "150",
+      "categoryId": "additives",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "additives-4",
+      "name": {
+        "mk": "Маслинки 100г",
+        "en": "Olives 100g"
+      },
+      "description": {
+        "mk": "Додатоци",
+        "en": "Sides"
+      },
+      "price": "80",
+      "categoryId": "additives",
+      "image": "",
+      "available": true,
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "additives-5",
+      "name": {
+        "mk": "Лепиња",
+        "en": "Bread"
+      },
+      "description": {
+        "mk": "Додатоци",
+        "en": "Sides"
+      },
+      "price": "50",
+      "categoryId": "additives",
+      "image": "",
+      "available": true,
+      "sortOrder": 4,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "additives-6",
+      "name": {
+        "mk": "Јајце",
+        "en": "Egg"
+      },
+      "description": {
+        "mk": "Додатоци",
+        "en": "Sides"
+      },
+      "price": "30",
+      "categoryId": "additives",
+      "image": "",
+      "available": true,
+      "sortOrder": 5,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "additives-7",
+      "name": {
+        "mk": "Помфрит 100г",
+        "en": "Fries 100g"
+      },
+      "description": {
+        "mk": "Додатоци",
+        "en": "Sides"
+      },
+      "price": "70",
+      "categoryId": "additives",
+      "image": "",
+      "available": true,
+      "sortOrder": 6,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "additives-8",
+      "name": {
+        "mk": "Сос",
+        "en": "Sauce"
+      },
+      "description": {
+        "mk": "Додатоци",
+        "en": "Sides"
+      },
+      "price": "40",
+      "categoryId": "additives",
+      "image": "",
+      "available": true,
+      "sortOrder": 7,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "cocktails-1",
+      "name": {
+        "mk": "Margarita",
+        "en": "Margarita"
+      },
+      "description": {
+        "mk": "Текила, трипл сек, сок од лимон",
+        "en": "Tequila, triple sec, lemon juice"
+      },
+      "price": "300",
+      "categoryId": "cocktails",
+      "image": "",
+      "available": true,
+      "sortOrder": 0,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "cocktails-2",
+      "name": {
+        "mk": "Tequila sunrise",
+        "en": "Tequila sunrise"
+      },
+      "description": {
+        "mk": "Текила, гранадин, сок од портокал",
+        "en": "Tequila, grenadine, orange juice"
+      },
+      "price": "270",
+      "categoryId": "cocktails",
+      "image": "",
+      "available": true,
+      "sortOrder": 1,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "cocktails-3",
+      "name": {
+        "mk": "Cuba libre",
+        "en": "Cuba libre"
+      },
+      "description": {
+        "mk": "Рум, кока кола, свежа лимета",
+        "en": "Rum, cola, fresh lime"
+      },
+      "price": "290",
+      "categoryId": "cocktails",
+      "image": "",
+      "available": true,
+      "sortOrder": 2,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "cocktails-4",
+      "name": {
+        "mk": "Mojito",
+        "en": "Mojito"
+      },
+      "description": {
+        "mk": "Бел рум, кафеав шеќер, нане, лед, сода",
+        "en": "White rum, brown sugar, mint, ice, soda"
+      },
+      "price": "320",
+      "categoryId": "cocktails",
+      "image": "",
+      "available": true,
+      "sortOrder": 3,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "cocktails-5",
+      "name": {
+        "mk": "Sex on the beach",
+        "en": "Sex on the beach"
+      },
+      "description": {
+        "mk": "Вотка, арчерс, сок од брусница, портокал",
+        "en": "Vodka, Archers, cranberry juice, orange juice"
+      },
+      "price": "300",
+      "categoryId": "cocktails",
+      "image": "",
+      "available": true,
+      "sortOrder": 4,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "cocktails-6",
+      "name": {
+        "mk": "Mai Tai",
+        "en": "Mai Tai"
+      },
+      "description": {
+        "mk": "Бел рум, црн рум, сок од лимета, портокал",
+        "en": "White rum, dark rum, lime juice, orange juice"
+      },
+      "price": "350",
+      "categoryId": "cocktails",
+      "image": "",
+      "available": true,
+      "sortOrder": 5,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "cocktails-7",
+      "name": {
+        "mk": "Cosmopolitan",
+        "en": "Cosmopolitan"
+      },
+      "description": {
+        "mk": "Вотка, трипл сек, сок од лимета, брусница",
+        "en": "Vodka, triple sec, lime juice, cranberry juice"
+      },
+      "price": "320",
+      "categoryId": "cocktails",
+      "image": "",
+      "available": true,
+      "sortOrder": 6,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "cocktails-8",
+      "name": {
+        "mk": "Hurricane",
+        "en": "Hurricane"
+      },
+      "description": {
+        "mk": "Бел и темен рум, сок од маракуја и лимета, гренадин, шеќерен сируп ",
+        "en": "Light and dark rum, passion fruit juice, lime juice, grenadine, simple syrup"
+      },
+      "price": "390",
+      "categoryId": "cocktails",
+      "image": "",
+      "available": true,
+      "sortOrder": 7,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "cocktails-9",
+      "name": {
+        "mk": "Long Island Iced Tea",
+        "en": "Long Island Iced Tea"
+      },
+      "description": {
+        "mk": "Бел рум, вотка, џин, текила, сок од лимон, кока кола, шеќерен сируп",
+        "en": "White rum, vodka, gin, tequila, lemon juice, cola, simple syrup"
+      },
+      "price": "380",
+      "categoryId": "cocktails",
+      "image": "",
+      "available": true,
+      "sortOrder": 8,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "cocktails-10",
+      "name": {
+        "mk": "AMF",
+        "en": "AMF"
+      },
+      "description": {
+        "mk": "Вотка, бел рум, текила, џин, син курасао, лимон, шеќерен сируп",
+        "en": "Vodka, white rum, tequila, gin, blue curaçao, lemon, simple syrup"
+      },
+      "price": "370",
+      "categoryId": "cocktails",
+      "image": "",
+      "available": true,
+      "sortOrder": 9,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "cocktails-11",
+      "name": {
+        "mk": "Pinacolada",
+        "en": "Pinacolada"
+      },
+      "description": {
+        "mk": "Бел рум, кокосов крем и рум, сок од ананас",
+        "en": "White rum, coconut cream, pineapple juice"
+      },
+      "price": "350",
+      "categoryId": "cocktails",
+      "image": "",
+      "available": true,
+      "sortOrder": 10,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "cocktails-12",
+      "name": {
+        "mk": "Gin Fizz",
+        "en": "Gin Fizz"
+      },
+      "description": {
+        "mk": "Џин, сок од лимон, шеќерен сируп, сода",
+        "en": "Gin, lemon juice, simple syrup, soda"
+      },
+      "price": "260",
+      "categoryId": "cocktails",
+      "image": "",
+      "available": true,
+      "sortOrder": 11,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "cocktails-13",
+      "name": {
+        "mk": "Blue Lagoon",
+        "en": "Blue Lagoon"
+      },
+      "description": {
+        "mk": "Вотка, син курасао, 7уп",
+        "en": "Vodka, blue curaçao, 7Up"
+      },
+      "price": "320",
+      "categoryId": "cocktails",
+      "image": "",
+      "available": true,
+      "sortOrder": 12,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "cocktails-14",
+      "name": {
+        "mk": "Bahama Mama",
+        "en": "Bahama Mama"
+      },
+      "description": {
+        "mk": "Бел рум, малибу, вишнова ракија, сок од портокал и лимон, шеќерен сируп",
+        "en": "White rum, Malibu, cherry brandy, orange juice, lemon juice, simple syrup"
+      },
+      "price": "350",
+      "categoryId": "cocktails",
+      "image": "",
+      "available": true,
+      "sortOrder": 13,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "cocktails-15",
+      "name": {
+        "mk": "Aperol Spritz",
+        "en": "Aperol Spritz"
+      },
+      "description": {
+        "mk": "Аперол, просеко, сода",
+        "en": "Aperol, prosecco, soda"
+      },
+      "price": "300",
+      "categoryId": "cocktails",
+      "image": "",
+      "available": true,
+      "sortOrder": 14,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "cocktails-16",
+      "name": {
+        "mk": "Blue Hawaii",
+        "en": "Blue Hawaii"
+      },
+      "description": {
+        "mk": "Бел рум, вотка, син курасао, сок од ананас и лимон, шеќерен сируп",
+        "en": "White rum, vodka, blue curaçao, pineapple juice, lemon juice, simple syrup"
+      },
+      "price": "340",
+      "categoryId": "cocktails",
+      "image": "",
+      "available": true,
+      "sortOrder": 15,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    },
+    {
+      "id": "cocktails-17",
+      "name": {
+        "mk": "Bloody Mary",
+        "en": "Bloody Mary"
+      },
+      "description": {
+        "mk": "Вотка, сок од домат и лимон, табаско, ворчестер сос, сол, црн пипер",
+        "en": "Vodka, tomato juice, lemon juice, Tabasco, Worcestershire sauce, salt, black pepper"
+      },
+      "price": "390",
+      "categoryId": "cocktails",
+      "image": "",
+      "available": true,
+      "sortOrder": 16,
+      "createdAt": "2026-07-09T22:51:00.654Z",
+      "updatedAt": "2026-07-09T22:51:00.654Z"
+    }
+  ]
+}
